@@ -1,0 +1,123 @@
+{
+  "schema_version": "1",
+  "run_id": "7a057026d3cfbeb06967c99ee746580fe5ea27cc43bd0b86b3ada23ed31995ff",
+  "summary": {
+    "warnings": 5,
+    "errors": 0,
+    "affected_scenarios": 5,
+    "affected_cells": 0,
+    "release_ready": true
+  },
+  "issues": [
+    {
+      "severity": "WARNING",
+      "stage": "authority",
+      "code": "CLAIM_REJECTED",
+      "scenario_id": "B1",
+      "account_id": "ACC-7201",
+      "clause_id": null,
+      "message": "stale_lifecycle",
+      "recoverable": true,
+      "fallback_used": "none",
+      "recommended_action": "Review the conflicting or unsupported source claim.",
+      "source_refs": [
+        {
+          "kind": "document_span",
+          "document_id": "cc24ec41732b21025590a49d8f05f4903c36e2e37985131eca7b0c10b42cf45d",
+          "content_sha256": "cc24ec41732b21025590a49d8f05f4903c36e2e37985131eca7b0c10b42cf45d",
+          "page_number": 2,
+          "span_id": "cf0083a0d52afabadc59e1d9d8aae90ecade3cfbe681c4bd88a7814e55bc09d3"
+        }
+      ],
+      "issue_id": "02ad7bc2632fab408ffa315f8d045d6dfc031ca108372eba4cb549a2bd30c6a2"
+    },
+    {
+      "severity": "WARNING",
+      "stage": "authority",
+      "code": "CLAIM_REJECTED",
+      "scenario_id": "P3",
+      "account_id": "ACC-7803",
+      "clause_id": null,
+      "message": "stale_lifecycle",
+      "recoverable": true,
+      "fallback_used": "none",
+      "recommended_action": "Review the conflicting or unsupported source claim.",
+      "source_refs": [
+        {
+          "kind": "document_span",
+          "document_id": "ec1dfb74dd4bf9ee8520981fad388271f90ff00334161dc3cfa0ae1bfc8e49f0",
+          "content_sha256": "ec1dfb74dd4bf9ee8520981fad388271f90ff00334161dc3cfa0ae1bfc8e49f0",
+          "page_number": 2,
+          "span_id": "e20e115edf3860f0201016b554631f4a38be993534a8aadc2823ff971672bc9b"
+        }
+      ],
+      "issue_id": "f09ad74b574b3b8f14db372885d284f1085aefea45193da2be1ec192437c6603"
+    },
+    {
+      "severity": "WARNING",
+      "stage": "authority",
+      "code": "CLAIM_REJECTED",
+      "scenario_id": "P6",
+      "account_id": "ACC-7806",
+      "clause_id": null,
+      "message": "stale_lifecycle",
+      "recoverable": true,
+      "fallback_used": "none",
+      "recommended_action": "Review the conflicting or unsupported source claim.",
+      "source_refs": [
+        {
+          "kind": "document_span",
+          "document_id": "aa4edc5862b2f94f38cf83bf88196f9349bd57f21254a67aa6f061dbe7a8272d",
+          "content_sha256": "aa4edc5862b2f94f38cf83bf88196f9349bd57f21254a67aa6f061dbe7a8272d",
+          "page_number": 2,
+          "span_id": "3673b578bfb843be58f90e7d6da0a17612da4dcd89805afd40aa24c89ac691c0"
+        }
+      ],
+      "issue_id": "50fb5c2fd0d2911cdd01b4956470f63296594a0dde750875623ed870ed726c0d"
+    },
+    {
+      "severity": "WARNING",
+      "stage": "authority",
+      "code": "CLAIM_REJECTED",
+      "scenario_id": "P8",
+      "account_id": "ACC-7808",
+      "clause_id": null,
+      "message": "stale_lifecycle",
+      "recoverable": true,
+      "fallback_used": "none",
+      "recommended_action": "Review the conflicting or unsupported source claim.",
+      "source_refs": [
+        {
+          "kind": "document_span",
+          "document_id": "bb9f81685f973be43dadb6e4f0bd4be77fcc90cb6099430b8d256fafb8735a6c",
+          "content_sha256": "bb9f81685f973be43dadb6e4f0bd4be77fcc90cb6099430b8d256fafb8735a6c",
+          "page_number": 2,
+          "span_id": "3dc31106fb39e621bffbc9debebf7d60cec32ce6d37d451204c05d91369e601b"
+        }
+      ],
+      "issue_id": "1267b5a2eb8a2934c2acf72f1de56e0e5b2d81dca4ff83ac6f2c3ce743b0943f"
+    },
+    {
+      "severity": "WARNING",
+      "stage": "authority",
+      "code": "CLAIM_REJECTED",
+      "scenario_id": "P9",
+      "account_id": "ACC-7809",
+      "clause_id": null,
+      "message": "stale_lifecycle",
+      "recoverable": true,
+      "fallback_used": "none",
+      "recommended_action": "Review the conflicting or unsupported source claim.",
+      "source_refs": [
+        {
+          "kind": "document_span",
+          "document_id": "ff1b19e09a5f2e392dbc812e1db57c554d97cadd8f139a8a56cdc0ae0bf176a2",
+          "content_sha256": "ff1b19e09a5f2e392dbc812e1db57c554d97cadd8f139a8a56cdc0ae0bf176a2",
+          "page_number": 2,
+          "span_id": "046b0eea3468b0843e013577949817b6931907e27a84303db6af2d579f916792"
+        }
+      ],
+      "issue_id": "01ab2e5b1ecd11fc3e68ff171b5039a795b5b548b046020fcd25fb0138426a96"
+    }
+  ]
+}
